@@ -1,6 +1,4 @@
-# How to create a news post
-
-## Quick guide
+# Quick guide
 
 In order to create a new piece of news to be displayed on the home page, you need to create a Markdown (or MDX) file in this location: `/src/content/news/NewPieceOfNews.md`
 
@@ -40,6 +38,6 @@ autoHideBannerAfter: 14
 The rest of the file can be just a Markdown code (which is compatible also with basic HTML code). The basic features of Markdown can be found on this external website: [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/).
 
 
-## Step-by-step guide
+# Step-by-step guide
 
 ...
