@@ -36,7 +36,7 @@ The JSON file has to follow specific structure to be properly processed by the l
                     "subsectionContent": [   // mandatory, array of dictionaries
                         {
                             "title": "Intro",   // mandatory: Name of the lecture/video
-                            "videoUrl": "https://www.youtube.com/watch?v=iVhrEiETIIk",   // mandatory, URL string: URL of the video
+                            "videoUrl": "https://www.youtube.com/watch?v=iVhrEiETIIk",   // mandatory, URL string: URL of the video (only YouTube currently supported)
                             "pdfName": "",   // optional, a string (gets automatically transformed into an array) or an array of strings: The filename(s) of a PDF or any other media appended to the lecture/video
                             "visible": true,   // optional, boolean, default true: Visibility of an individual lecture/video
                             "label": "",   // optional: So far not implemented
@@ -44,7 +44,9 @@ The JSON file has to follow specific structure to be properly processed by the l
                             "description": ""   // optional: Description of the lecture/video (no length limit)
                         },
                     ]
-                }]
-        }]
+                },
+            ]
+        },
+    ]
 }
 ```
