@@ -18,14 +18,7 @@ In root folder of the project (`/astro-mamaweb`) you can find the following file
 
 **Files highlighted with an asterisk (*) should not be edited until you know what you are doing or you have a good reason for it!**
 
-In order to be able to locally build and display the pages that include automatically fetched lists of publications from ORCID (e.g. [mama-group.cz/mancal/publications](https://mama-group.cz/mancal/publications)) you need to create an account there and generate an API access token. Once you have it, create the `.env` text file in the root folder with the following content:
-
-```
-ORCID_ACCESS_TOKEN = "XXX"
-```
-
-where you replace `XXX` with your (32-digit) token. You can still edit, develop and send pull requests of your code even without having created the `.env` file, creating ORCID account and generating API access token since my access token is securely stored on GitHub and used for the actual deployment of the website to Netlify server. You just won't be able to locally preview the pages with lists of publications.
-
+---
 
 The `/src` folder has the following structure:
 
@@ -34,9 +27,10 @@ The `/src` folder has the following structure:
 | `/assets` | Images used to build the website (logos, etc.) |
 | `/components` | Bits and pieces of websites that can be used multiple times |
 | `/content` | Content for News (`/content/news`), custom personal webpages of group members (`/content/custom`), or definition of the group (`/contents/group.json`) |
-| `/data` | ? |
+| `/data` | Folder with scripts to handle collections and dynamic URL |
+| `/integrations` | custom integrated scripts that are ran during the build |
 | `/layouts` | Main layouts of the pages |
-| `/pages` | !!! The tree structure of this folder directly translates into the webpage tree !!! The webpages themselves |
+| `/pages` | **!!! The tree structure of this folder directly translates into the webpage tree !!!** ... The webpages themselves |
 | `/plugins` | Folder for script files based on plugins |
 | `/scripts` | Scripts that are used on multiple places of the website |
 | `/styles` | Folder for CSS styles |
@@ -56,6 +50,53 @@ The content folder is the one a contributor to the website will be interacting w
 
 
 ### Folder `/pages`
+
+The content and tree structure of this folder directly translates into webpage tree and each `.astro` file generates (at least) one webpage. 
+
+In general, the file/folder name is directly translated into URL path. There are several other rules and mechanism that are utilized though.
+
+In order to create a website (lets say `mama-group.cz/botany`) we have several options. 
+
+- create a file `/src/botany.astro`
+- create a folder `/src/botany` with Astro file `index.astro` in it
+
+*more advanced way using dynamical generation:*
+- create file `/src/[course].astro` and in it specify the variable `course` to be passed to Astro.props to generate the static website(s)
+
+By combining all of these listed approaches you can build pretty much anything using Astro.
+
+***NOTE:*** *from this directly follows that the home page [www.mama-group.cz](www.mama-group.cz) is represented by the file* `/src/index.astro`.
+
+
+### Folder `/components`
+
+| File/Folder | Description | 
+| :--- | :--- |
+| `/blog` | Mostly redundant files from the original template, might be useful in the future though ... |
+| `/carousel` | Components for the Embla carousel on the title page |
+| `/events` | Components for event posts |
+| `/layout` | Basic page layouts determing the page width, its scaling, etc.|
+| `/news` | Components for news post|
+| `/resume` | Components for resume/CV |
+
+
+
+
+### Folder `/scripts`
+
+The custom folder `/scripts` currently contains a single JavaScript file, `orcidFetcher.js`, which as its name suggests is responsible for fetching the ORCID database for publication entries. The file itself is devided into two parts/copies. One involves somewhat more computationally demanding fetching of author names (a HTTP GET request has to be sent for each individuel publication, sometimes even multiple times per a publication due to server timeout requests). The other piece of code doesn't fetch the authors so it needs sending just a single HTTP GET request to the server. The lightweight version is left here for eventual debugging purposes to exclude potential error stemming from from poor internet connection and hence too many server timeout request errors.
+
+In the script, you can eventually increase the default values of the variable `retries=10` and `backoff=600` (in miliseconds) in the function argument definition to deal with errors coming from this script.
+
+### Folder `/utils`
+
+This folder contains several TypeScript files that generally handle operations regarding string formatting, dates, table of contents (not currently in use), etc.
+
+### Folder `/assets`
+
+In the assets folder are stored fonts, images, logos and other files that are used during building the website. The files stored here are not accessible from the browser, they don't have any URL assigned. 
+
+You can put there media files that you don't want to be "downloadable" and you just want the to use on some webpage.
 
 
 

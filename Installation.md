@@ -1,0 +1,1 @@
+The installation and setup guide can be found in the README.md file displayed on the main page of the [GitHub project](https://github.com/MichalPt/astro-mamagroup-web).
