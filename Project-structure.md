@@ -39,14 +39,16 @@ The `/src` folder has the following structure:
 | `site.config.ts` | Config file |
 | other |  |
 
-**IMPORTANT** - do NOT rename the `/src` subfolders! Their names need to be like this to get properly recognized by Astro and its plugins and integrations.
+***IMPORTANT*** - *do NOT rename the `/src` subfolders! Their names need to be like this to get properly recognized by Astro and its plugins and integrations.*
+
+
 
 
 ## Some important folders and structure of their content
 
 ### Folder `/content`
 
-The content folder is the one a contributor to the website will be interacting with the most often. It contains all the input JSON files that are sourced to create parts of the website like courses (`/mancal-teaching`, `/maly-teaching`), news (`/news`), events (`/events`), outreach (`/mancal-outreach`), or members of the group (`group.json`) and files to customize their personal profile website (`/custom`).
+The content folder is the one a contributor to the website will be interacting with the most often. It contains all the input JSON files that are sourced to create parts of the website like courses (`/mancal-teaching`, `/maly-teaching`), news (`/news`), events (`/events`), outreach (`/mancal-outreach`), custom alerts using the banner (`banner-alerts.json`), or members of the group (`group.json`) and files to customize their personal profile website (`/custom`).
 
 
 ### Folder `/pages`
@@ -61,9 +63,42 @@ In order to create a website (lets say `mama-group.cz/botany`) we have several o
 - create a folder `/src/botany` with Astro file `index.astro` in it
 
 *more advanced way using dynamical generation:*
-- create file `/src/[course].astro` and in it specify the variable `course` to be passed to Astro.props to generate the static website(s)
+- create file `/src/[course].astro` and in it specify the variable `course` to be passed to Astro.params to generate the static website(s). For example the following JS code:
 
-By combining all of these listed approaches you can build pretty much anything using Astro.
+```js
+export async function getStaticPaths() {
+    const courses = await getCollection("courseLibrary");
+    return courses.map((item) => ({
+        params: {
+            course: item.data.name,
+        },
+        props: {
+            item,
+        },
+    }));
+}
+```
+
+and a following JSON file:
+
+```json
+[
+  {
+    "name" : "botany",
+    "subject" : "plants",
+    "semester" : "summer"
+  },
+  {
+    "name" : "math",
+    "subject" : "numbers",
+    "semester" : "winter"
+  }
+]
+```
+
+would after a proper definition of the collection `courseLibrary` and creating its loader create two webpages: `www.mama-group.cz/botany` and `www.mama-group.cz/math`.
+
+By combining all of the listed approaches you can build pretty much anything using Astro.
 
 ***NOTE:*** *from this directly follows that the home page [www.mama-group.cz](www.mama-group.cz) is represented by the file* `/src/index.astro`.
 
@@ -75,28 +110,41 @@ By combining all of these listed approaches you can build pretty much anything u
 | `/blog` | Mostly redundant files from the original template, might be useful in the future though ... |
 | `/carousel` | Components for the Embla carousel on the title page |
 | `/events` | Components for event posts |
-| `/layout` | Basic page layouts determing the page width, its scaling, etc.|
-| `/news` | Components for news post|
+| `/layout` | Basic page layouts determing the page width, its scaling, etc. |
+| `/news` | Components for news posts |
 | `/resume` | Components for resume/CV |
-
-
 
 
 ### Folder `/scripts`
 
 The custom folder `/scripts` currently contains a single JavaScript file, `orcidFetcher.js`, which as its name suggests is responsible for fetching the ORCID database for publication entries. The file itself is devided into two parts/copies. One involves somewhat more computationally demanding fetching of author names (a HTTP GET request has to be sent for each individuel publication, sometimes even multiple times per a publication due to server timeout requests). The other piece of code doesn't fetch the authors so it needs sending just a single HTTP GET request to the server. The lightweight version is left here for eventual debugging purposes to exclude potential error stemming from from poor internet connection and hence too many server timeout request errors.
 
-In the script, you can eventually increase the default values of the variable `retries=10` and `backoff=600` (in miliseconds) in the function argument definition to deal with errors coming from this script.
+In the script, you can eventually increase the default values of the variable `retries=10` and `backoff=600` (in miliseconds) in the function's arguments definition to deal with errors coming from this script.
+
 
 ### Folder `/utils`
 
 This folder contains several TypeScript files that generally handle operations regarding string formatting, dates, table of contents (not currently in use), etc.
+
 
 ### Folder `/assets`
 
 In the assets folder are stored fonts, images, logos and other files that are used during building the website. The files stored here are not accessible from the browser, they don't have any URL assigned. 
 
 You can put there media files that you don't want to be "downloadable" and you just want the to use on some webpage.
+
+Currently, you can find here the following folders: `/fonts`, `/images`, `/profile_photos`
+
+
+### Folder `/styles`
+
+The folder styles contains a single file defining the CSS styles for the entire project, `global.css`.
+
+***NOTE:*** *You can find `<style>...</style>` blocks with local CSS definitions in some of the `.astro` files as well though.*
+
+
+
+
 
 
 
