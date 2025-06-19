@@ -1,17 +1,21 @@
+# How to create an event
+
+## Quick guide
+
 In order to create a new event to be displayed on the home page, you need to create a Markdown (or MDX) file in this location: `/src/content/events/NewEvent.md`
 
 The Markdown file has the following fields in the header:
 
 | FIELD | DESCRIPTION | EXAMPLE |
-| --- | --- | --- |
-| ***name*** | mandatory, string | `"Awards for posters"` |
-| ***date*** | mandatory, string or an array of strings (from-to) in the format YYYY-MM-DD | `["2026-05-10", "2026-05-14"]` |
-| *group* | optional, string, category of the event (creates a folder) | `"maymeeting"` |
-| *tags* | optional, array of strings | `["award", "poster", "conference"]` |
-| *visible* | optional (default `true`), boolean | `false` |
-| *createBanner* | optional (default `false`), boolean, toggle to display banner about the news | `true` |
-| *autoHideBanner* | optional (default `true`), boolean, toggle to hide the banner after the event ends  | `true` |
-| *icon* | optional (default `"ri:team-fill"`), string, specific ID of the icon from [Iconify](https://icon-sets.iconify.design/) (currently installed iconsets are: [Solar](https://icon-sets.iconify.design/solar/?keyword=solar), [Remix Icon](https://icon-sets.iconify.design/ri/?keyword=ri), [Huge Icons](https://icon-sets.iconify.design/hugeicons/?keyword=huge), [Material Design Icons](https://icon-sets.iconify.design/mdi/?keyword=mdi), [OpenSearch UI](https://icon-sets.iconify.design/oui/?keyword=oui), [Fluent UI System Icons](https://icon-sets.iconify.design/fluent/?keyword=fluent)) to be used next to the title | `"fluent:book-24-filled"` |
+| :--- | :--- | :--- |
+| ***name*** | *mandatory, string* | `"Awards for posters"` |
+| ***date*** | *mandatory, string or an array of strings (from-to) in the format YYYY-MM-DD* | `["2026-05-10", "2026-05-14"]` |
+| *group* | *optional, string:* category of the event (creates a folder) | `"maymeeting"` |
+| *tags* | *optional, array of strings* | `["award", "poster", "conference"]` |
+| *visible* | *optional (default `true`), boolean* | `false` |
+| *createBanner* | *optional (default `false`), boolean:* toggle to display banner about the news | `true` |
+| *autoHideBanner* | *optional (default `true`), boolean:* toggle to hide the banner after the event ends  | `true` |
+| *icon* | *optional (default `"ri:team-fill"`), string:* specific ID of the icon from [Iconify](https://icon-sets.iconify.design/) (currently installed iconsets are: [Solar](https://icon-sets.iconify.design/solar/?keyword=solar), [Remix Icon](https://icon-sets.iconify.design/ri/?keyword=ri), [Huge Icons](https://icon-sets.iconify.design/hugeicons/?keyword=huge), [Material Design Icons](https://icon-sets.iconify.design/mdi/?keyword=mdi), [OpenSearch UI](https://icon-sets.iconify.design/oui/?keyword=oui), [Fluent UI System Icons](https://icon-sets.iconify.design/fluent/?keyword=fluent)) to be used next to the title | `"fluent:book-24-filled"` |
 
 
 The header can look something like this:
@@ -30,3 +34,9 @@ autoHideBanner: true
 ```
 
 The rest of the file can be just a Markdown code (which is compatible also with basic HTML code). The basic features of Markdown can be found on this external website: [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/).
+
+
+
+## Step-by-step guide
+
+...

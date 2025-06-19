@@ -1,20 +1,24 @@
+# How to create a news post
+
+## Quick guide
+
 In order to create a new piece of news to be displayed on the home page, you need to create a Markdown (or MDX) file in this location: `/src/content/news/NewPieceOfNews.md`
 
 The Markdown file has the following fields in the header:
 
 | FIELD | DESCRIPTION | EXAMPLE |
-| --- | --- | --- |
-| ***title*** | mandatory, string | `"Awards for posters"` |
-| ***date*** | mandatory, string in the format YYYY-MM-DD | `"2026-03-31"` |
-| *updatedDate* | optional, string int he format YYYY-MM-DD | `"2026-04-01"` |
-| *image* | optional, string, name of the file within `/src/assets/images` | `"group-photo.jpg"` |
-| *tags* | optional, array of strings | `["award", "poster", "conference"]` |
-| *teaser* | optional, string, short description of the news | `"Members of our group were awarded for their posters"` |
-| *visible* | optional (default `true`), boolean | `false` |
-| *createBanner* | optional (default `false`), boolean, toggle to display banner about the news | `true` |
-| *autoHideBanner* | optional (default `true`), boolean, toggle to setup display timer | `true` |
-| *autoHideBannerAfter* | optional (default 30), integer or string (in days), for howlong is the banner supposed to be displayed on the website | `45` |
-| *icon* | optional (default `"solar:clipboard-list-bold"`), string, specific ID of the icon from [Iconify](https://icon-sets.iconify.design/) (currently installed iconsets are: [Solar](https://icon-sets.iconify.design/solar/?keyword=solar), [Remix Icon](https://icon-sets.iconify.design/ri/?keyword=ri), [Huge Icons](https://icon-sets.iconify.design/hugeicons/?keyword=huge), [Material Design Icons](https://icon-sets.iconify.design/mdi/?keyword=mdi), [OpenSearch UI](https://icon-sets.iconify.design/oui/?keyword=oui), [Fluent UI System Icons](https://icon-sets.iconify.design/fluent/?keyword=fluent)) to be used next to the title | `"fluent:book-24-filled"` |
+| :--- | :--- | :--- |
+| ***title*** | *mandatory, string* | `"Awards for posters"` |
+| ***date*** | *mandatory, string in the format YYYY-MM-DD* | `"2026-03-31"` |
+| *updatedDate* | *optional, string int he format YYYY-MM-DD* | `"2026-04-01"` |
+| *image* | *optional, string:* name of the file within `/src/assets/images` | `"group-photo.jpg"` |
+| *tags* | *optional, array of strings* | `["award", "poster", "conference"]` |
+| *teaser* | *optional, string:* short description of the news | `"Members of our group were awarded for their posters"` |
+| *visible* | *optional (default `true`), boolean* | `false` |
+| *createBanner* | *optional (default `false`), boolean:* toggle to display banner about the news | `true` |
+| *autoHideBanner* | *optional (default `true`), boolean:* toggle to setup display timer | `true` |
+| *autoHideBannerAfter* | *optional (default 30), integer or string (in days):* number of days for which is the banner supposed to be displayed on the website | `45` |
+| *icon* | *optional (default `"solar:clipboard-list-bold"`), string:* specific ID of the icon from [Iconify](https://icon-sets.iconify.design/) (iconsets currently installed in the project: [Solar](https://icon-sets.iconify.design/solar/?keyword=solar), [Remix Icon](https://icon-sets.iconify.design/ri/?keyword=ri), [Huge Icons](https://icon-sets.iconify.design/hugeicons/?keyword=huge), [Material Design Icons](https://icon-sets.iconify.design/mdi/?keyword=mdi), [OpenSearch UI](https://icon-sets.iconify.design/oui/?keyword=oui), [Fluent UI System Icons](https://icon-sets.iconify.design/fluent/?keyword=fluent)) to be used next to the title | `"fluent:book-24-filled"` |
 
 
 The header can look something like this:
@@ -34,3 +38,8 @@ autoHideBannerAfter: 14
 ```
 
 The rest of the file can be just a Markdown code (which is compatible also with basic HTML code). The basic features of Markdown can be found on this external website: [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/).
+
+
+## Step-by-step guide
+
+...

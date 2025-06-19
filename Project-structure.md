@@ -1,6 +1,6 @@
 ## Structure of the Project
 
-In root folder of the project (`/astro-mamaweb`) you can find the following files and folders:
+In the root folder of the project (`/astro-mamaweb`), you can find the following files and folders:
 
 | File/Folder | Description | 
 | :--- | :--- |
@@ -37,9 +37,9 @@ The `/src` folder has the following structure:
 | `/utils` | Folder for small handy scripts |
 | `content.config.ts` | Config file |
 | `site.config.ts` | Config file |
-| other |  |
+| other... |  |
 
-***IMPORTANT*** - *do NOT rename the `/src` subfolders! Their names need to be like this to get properly recognized by Astro and its plugins and integrations.*
+> ***IMPORTANT*** - *do NOT rename the `/src` subfolders! Their names need to be like this to get properly recognized by Astro and its plugins and integrations.*
 
 
 
@@ -100,7 +100,7 @@ would after a proper definition of the collection `courseLibrary` and creating i
 
 By combining all of the listed approaches you can build pretty much anything using Astro.
 
-***NOTE:*** *from this directly follows that the home page [www.mama-group.cz](www.mama-group.cz) is represented by the file* `/src/index.astro`.
+> ***NOTE:*** *from this directly follows that the home page [www.mama-group.cz](www.mama-group.cz) is represented by the file* `/src/index.astro`.
 
 
 ### Folder `/components`
@@ -140,7 +140,7 @@ Currently, you can find here the following folders: `/fonts`, `/images`, `/profi
 
 The folder styles contains a single file defining the CSS styles for the entire project, `global.css`.
 
-***NOTE:*** *You can find `<style>...</style>` blocks with local CSS definitions in some of the `.astro` files as well though.*
+> ***NOTE:*** *You can find `<style>...</style>` blocks with local CSS definitions in some of the `.astro` files as well though.*
 
 
 
