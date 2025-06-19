@@ -17,6 +17,8 @@ The Markdown file has the following fields in the header:
 | *autoHideBanner* | *optional (default `true`), boolean:* toggle to hide the banner after the event ends  | `true` |
 | *icon* | *optional (default `"ri:team-fill"`), string:* specific ID of the icon from [Iconify](https://icon-sets.iconify.design/) (currently installed iconsets are: [Solar](https://icon-sets.iconify.design/solar/?keyword=solar), [Remix Icon](https://icon-sets.iconify.design/ri/?keyword=ri), [Huge Icons](https://icon-sets.iconify.design/hugeicons/?keyword=huge), [Material Design Icons](https://icon-sets.iconify.design/mdi/?keyword=mdi), [OpenSearch UI](https://icon-sets.iconify.design/oui/?keyword=oui), [Fluent UI System Icons](https://icon-sets.iconify.design/fluent/?keyword=fluent)) to be used next to the title | `"fluent:book-24-filled"` |
 
+> **NOTE:** The definition of these fields can be found in the TypeScript file `/src/content.config.ts`. The definitions of the loading schemas follow the syntax of [Zod 4](https://zod.dev/api).
+
 
 The header can look something like this:
 

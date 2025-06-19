@@ -18,6 +18,7 @@ The Markdown file has the following fields in the header:
 | *autoHideBannerAfter* | *optional (default 30), integer or string (in days):* number of days for which is the banner supposed to be displayed on the website | `45` |
 | *icon* | *optional (default `"solar:clipboard-list-bold"`), string:* specific ID of the icon from [Iconify](https://icon-sets.iconify.design/) (iconsets currently installed in the project: [Solar](https://icon-sets.iconify.design/solar/?keyword=solar), [Remix Icon](https://icon-sets.iconify.design/ri/?keyword=ri), [Huge Icons](https://icon-sets.iconify.design/hugeicons/?keyword=huge), [Material Design Icons](https://icon-sets.iconify.design/mdi/?keyword=mdi), [OpenSearch UI](https://icon-sets.iconify.design/oui/?keyword=oui), [Fluent UI System Icons](https://icon-sets.iconify.design/fluent/?keyword=fluent)) to be used next to the title | `"fluent:book-24-filled"` |
 
+> **NOTE:** The definition of these fields can be found in the TypeScript file `/src/content.config.ts`. The definitions of the loading schemas follow the syntax of [Zod 4](https://zod.dev/api).
 
 The header can look something like this:
 
