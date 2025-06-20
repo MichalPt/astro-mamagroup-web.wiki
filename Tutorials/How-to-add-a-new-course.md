@@ -1,23 +1,35 @@
 # Quick guide 
 
-The best practise to create a website for a new course is to create a folder with a JSON file in the directory: `/src/content/mancal-teaching/new-course-name/anything.json` or `/src/content/maly-teaching/new-course-name/anything.json`. 
+The best practise to create a website for a new course is to create a folder with a JSON file in the directory `/src/content/mancal-teaching` or `/src/content/maly-teaching`. 
 
 > **IMPORTANT:** The folder name is used as a slug in the URL path. Even though there are safety measures that ensure the path will be always valid, please use something reasonable, unique, and don't use special symbols like `/\><;?:!#`.
 
 The folder needs to have the following structure:
 
-    /src/content/mancal-teaching
-                         └── /my-awesome-course-I
-                                    ├── /files
-                                    │      ├── lecture-1.pdf
-                                    │      └── lecture-2.pdf
-                                    └── file.json
+    src
+    └── content
+        └── mancal-teaching
+            └── my-awesome-course-XIV
+                ├── content.json
+                └── files
+                    ├── lecture-1.pdf
+                    └── lecture-2.pdf
+                 
 
-This example would produce a webpage `www.mama-group.cz/mancal/teaching/my-awesome-course-i` with an overview of lectures following the content of the `file.json` file and the lecture notes from `/files` folder can be linked to individual lectures using just their filename.
+This example would produce a webpage `www.mama-group.cz/mancal/teaching/my-awesome-course-xiv` with an overview of lectures following the content of the `content.json` file. The lecture notes from `/files` folder can be linked to individual lectures using the `"pdfName"` keyword (complete list of JSON file mandatory and optional keywords are listed below) and just their filename (no further path must not be specified!).
 
-> **NOTE:** The loader searches the parent directory for any JSON file and uses the first part of its path using slash (`/`) as a delimiter. So, if you place the JSON file directly to lets say `/mancal-teaching`, the JSON filename will be used in the course URL path. If you create a folder (**recommended**) and place the JSON file there (optionally alongside a `/files` directory for some lecture notes), the folder name will be used instead and the JSON file name will be discarded.
+If creating also the `/files` subfolder for lecture notes or any other media, please ensure they all have unique filenames!
 
-The JSON file has to follow specific structure to be properly processed by the loader and static path generator:
+> **NOTE:** What actually goes on behind the curtain ... The collection loader searches the parent directory (e.g. `/mancal-teaching`) for any JSON file and uses the last part of its path using a slash (`/`) as a delimiter. 
+>
+> So, if you place the JSON file directly to lets say `/mancal-teaching`, the **JSON filename** will be used in the course URL path (but appending files to the lecture won't be supported!). 
+>
+>If you create a folder (***recommended***) as described above and place the JSON file there (optionally alongside a `/files` directory for some lecture notes), the **folder name** will be used instead and the JSON file name will be discarded.
+
+
+## JSON file structure
+
+The JSON file has to follow specific structure to be properly processed by the loader, static path generator, and webpage renderer. Here is an example with all supported keywords:
 
 ```json
 {
@@ -56,4 +68,8 @@ The JSON file has to follow specific structure to be properly processed by the l
 
 > **NOTE:** The definition of the loading scheme can be found in the TypeScript file `/src/content.config.ts`. The definitions of the loading schemes follow the syntax of [Zod 4](https://zod.dev/api).
 
-> **INSIDER NOTE:** As mentioned in the project structure overview, only files and media stored in the `/public` folder are downloadable and have their own URL assigned. For simplicity and ease of use though, the lecture notes/media stored in the `/src/.../course-name/files` folder will still be downloadable and behave exactly as if they were placed in the `/public` folder. That is because they all get copied there during building the project on the server. The script that carries out this operation can be found in `/src/integrations/copy-files.js` and it is passed to Netlify backend as a integration in the `astro.config.ts`.
+> **INSIDER NOTE:** As mentioned in the project structure overview, only files and media stored in the `/public` folder are directlz downloadable and have their own URL assigned. 
+>
+> For simplicity and ease of use though, the lecture notes or media stored in the `/src/.../course-name/files` folder will still be downloadable and behave exactly as if they were placed in the `/public` folder. That is because they all get automatically copied there during building the project on the server. The script that carries out this operation can be found in `/src/integrations/copy-files.js` and it is passed to Netlify server as an integration in the `astro.config.ts`.
+>
+> The target destination for the copied files is for example `/public/content/mancal-teaching/quantum-optics-i/files/lecture-1.pdf` which will then be accessible through a URL `www.mama-group.cz/content/mancal-teaching/quantum-optics-i/files/lecture-1.pdf`.
