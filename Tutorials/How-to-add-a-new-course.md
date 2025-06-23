@@ -1,10 +1,10 @@
 # Quick guide 
 
-The best practise to create a website for a new course is to create a folder with a JSON file in the directory `/src/content/mancal-teaching` or `/src/content/maly-teaching`. 
+The best practise to create a website for a new course is to create a folder with a JSON file in it inside the directory `/src/content/mancal-teaching` or `/src/content/maly-teaching`. 
 
 > **IMPORTANT:** The folder name is used as a slug in the URL path. Even though there are safety measures that ensure the path will be always valid, please use something reasonable, unique, and don't use special symbols like `/\><;?:!#`.
 
-The folder needs to have the following structure:
+The folder should ideally have the following structure:
 
     src
     └── content
@@ -16,7 +16,7 @@ The folder needs to have the following structure:
                     └── lecture-2.pdf
                  
 
-This example would produce a webpage `www.mama-group.cz/mancal/teaching/my-awesome-course-xiv` with an overview of lectures following the content of the `content.json` file. The lecture notes from `/files` folder can be linked to individual lectures using the `"pdfName"` keyword (complete list of JSON file mandatory and optional keywords are listed below) and just their filename (no further path must not be specified!).
+This example would produce a webpage `www.mama-group.cz/mancal/teaching/my-awesome-course-xiv` with an overview of lectures following the content of the `content.json` file. The lecture notes from `/files` folder can be linked to individual lectures using the `"pdfName"` keyword (complete list of JSON file mandatory and optional keywords are listed below) and **just their filename** (no further path is needed!).
 
 If creating also the `/files` subfolder for lecture notes or any other media, please ensure they all have unique filenames!
 
@@ -24,7 +24,7 @@ If creating also the `/files` subfolder for lecture notes or any other media, pl
 >
 > So, if you place the JSON file directly to lets say `/mancal-teaching`, the **JSON filename** will be used in the course URL path (but appending files to the lecture won't be supported!). 
 >
->If you create a folder (***recommended***) as described above and place the JSON file there (optionally alongside a `/files` directory for some lecture notes), the **folder name** will be used instead and the JSON file name will be discarded.
+>If you create a folder (***recommended***) as described above and place the JSON file there (optionally alongside a `/files` directory for some lecture notes or other media), the **folder name** will be used instead and the JSON file name will be technically discarded.
 
 
 ## JSON file structure
