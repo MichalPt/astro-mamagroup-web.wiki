@@ -53,6 +53,7 @@ The JSON file has to follow specific structure to be properly processed by the l
                             "title": "Intro",   // mandatory: Name of the lecture/video
                             "videoUrl": "https://www.youtube.com/watch?v=iVhrEiETIIk",   // mandatory, URL string: URL of the video (only YouTube currently supported)
                             "pdfName": "",   // optional, a string (gets automatically transformed into an array) or an array of strings: The filename(s) of a PDF or any other media appended to the lecture/video
+                            "date": "",   // optional, string in the format "YYYY-MM-DD": date displayed next to the video link
                             "visible": true,   // optional, boolean, default true: Visibility of an individual lecture/video
                             "label": "",   // optional: So far not implemented
                             "tags": [],   // optional, array of strings: Tags/keywords for the lecture/video 
