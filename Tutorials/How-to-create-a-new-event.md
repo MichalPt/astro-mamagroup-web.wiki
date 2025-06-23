@@ -1,6 +1,4 @@
-# How to create an event
-
-## Quick guide
+# Quick guide
 
 In order to create a new event to be displayed on the home page, you need to create a Markdown (or MDX) file in this location: `/src/content/events/NewEvent.md`
 
@@ -39,6 +37,6 @@ The rest of the file can be just a Markdown code (which is compatible also with 
 
 
 
-## Step-by-step guide
+# Step-by-step guide
 
 ...

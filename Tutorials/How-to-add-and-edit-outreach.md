@@ -1,3 +1,5 @@
+# Quick guide
+
 To change or add content to the outreach website you need to update the `outreach.json` file located in `/src/content/mancal-outreach` directory.
 
 The JSON file is designed as an array of entries corresponding to individual outreach classes/series of presentations/public lectures.

@@ -1,3 +1,5 @@
+# Quick guide
+
 The information about the group and its members is stored in a single JSON file `/src/content/group.json`.
 
 The JSON file is designed as an array of individual entries representing the group members, both recent and past. 
