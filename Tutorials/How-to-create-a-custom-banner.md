@@ -33,4 +33,4 @@ Here is an example of a JSON entry:
 
 which will produce the following banner that would be displayed till 28 June 2025.
 
-![Custom banner example](images/custom-banner-example.png)
+[[https://github.com/MichalPt/astro-mamagroup-web/blob/main/images/banner-example-01.png|alt=banner]]
