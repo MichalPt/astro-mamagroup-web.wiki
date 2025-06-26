@@ -44,3 +44,7 @@ Each entry is a dictionary with the following supported keywords as shown on an 
 }
 ```
 
+> ***IMPORTANT:*** The JSON file parser is sensitive to hanging commas after the last array and dictionary entries! Having a comma there may result into a parsing error!
+>
+> VS Code is automatically checking for that and highlighting the extra commas by a red wiggly line.
+

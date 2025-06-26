@@ -54,3 +54,7 @@ Here is an example of a single entry in `group.json` file:
     ...
 ]
 ```
+
+> ***IMPORTANT:*** The JSON file parser is sensitive to hanging commas after the last array and dictionary entries! Having a comma there may result into a parsing error!
+>
+> VS Code is automatically checking for that and highlighting the extra commas by a red wiggly line.

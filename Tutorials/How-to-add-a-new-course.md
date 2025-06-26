@@ -67,6 +67,10 @@ The JSON file has to follow specific structure to be properly processed by the l
 }
 ```
 
+> ***IMPORTANT:*** The JSON file parser is sensitive to hanging commas after the last array and dictionary entries! Having a comma there may result into a parsing error!
+>
+> VS Code is automatically checking for that and highlighting the extra commas by a red wiggly line.
+
 > **NOTE:** The definition of the loading scheme can be found in the TypeScript file `/src/content.config.ts`. The definitions of the loading schemes follow the syntax of [Zod 4](https://zod.dev/api).
 
 > **INSIDER NOTE:** As mentioned in the project structure overview, only files and media stored in the `/public` folder are directlz downloadable and have their own URL assigned. 
