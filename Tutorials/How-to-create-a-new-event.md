@@ -37,7 +37,7 @@ autoHideBanner: true
 
 The rest of the file can be just a Markdown code (which is compatible also with basic HTML code). The basic features of Markdown can be found on this external website: [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/).
 
-All events are displayed on the home page bottom ([`mama-group.cz`](https://mama-group.cz)) and also on their dedicated webpage Events ([`mama-group.cz/events`](https://mama-group.cz/events). The later also supports RSS 2.0 feed for a majority of RSS feed readers (just add the website URL and the reader will automatically locate the RSS XML file) as expanded upon below.
+All events are displayed on the home page bottom ([`mama-group.cz`](https://mama-group.cz)) and also on their dedicated webpage News ([`mama-group.cz/events`](https://mama-group.cz/events)). The later also supports RSS 2.0 feed for a majority of RSS feed readers (just click the RSS icon next to the headline to open a RSS XML file and add the website URL into the feed reader) as expanded upon below.
 
 # Step-by-step guide
 
@@ -45,6 +45,6 @@ All events are displayed on the home page bottom ([`mama-group.cz`](https://mama
 
 ## Adding RSS feed
 
-Here is an example of a RSS feed using free RSS feed Google Chrome extension [*feeder.co*](https://feeder.co):
+Here is an example of a RSS feed using free RSS feed Google Chrome/Mozilla Firefox/MS Edge extension [*feeder.co*](https://feeder.co):
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-rss-01.png|alt=events-rss]]
