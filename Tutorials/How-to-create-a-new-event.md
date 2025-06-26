@@ -17,6 +17,8 @@ The Markdown file has the following fields in the header:
 
 > **NOTE:** The definition of these fields can be found in the TypeScript file `/src/content.config.ts`. The definitions of the loading schemas follow the syntax of [Zod 4](https://zod.dev/api).
 
+> ***NOTE (banner):*** All banners provide an option to be closed using a cross button on their right side. Upon closing, the banner remains closed for 30 minutes during which the user is able to freely browse the entire website, banner-free. After 30 minutes it reappears.
+
 
 The header can look something like this:
 
@@ -35,8 +37,14 @@ autoHideBanner: true
 
 The rest of the file can be just a Markdown code (which is compatible also with basic HTML code). The basic features of Markdown can be found on this external website: [https://www.markdownguide.org/cheat-sheet/](https://www.markdownguide.org/cheat-sheet/).
 
-
+All events are displayed on the home page bottom ([`mama-group.cz`](https://mama-group.cz)) and also on their dedicated webpage Events ([`mama-group.cz/events`](https://mama-group.cz/events). The later also supports RSS 2.0 feed for a majority of RSS feed readers (just add the website URL and the reader will automatically locate the RSS XML file) as expanded upon below.
 
 # Step-by-step guide
 
 ...
+
+## Adding RSS feed
+
+Here is an example of a RSS feed using free RSS feed Google Chrome extension [*feeder.co*](https://feeder.co):
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-rss-01.png|alt=events-rss]]

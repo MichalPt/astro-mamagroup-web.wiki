@@ -42,3 +42,9 @@ The rest of the file can be just a Markdown code (which is compatible also with 
 # Step-by-step guide
 
 ... to be added ...
+
+## Adding RSS feed
+
+Here is an example of a RSS feed using free RSS feed Google Chrome extension [*feeder.co*](https://feeder.co):
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/news-rss-01.png|alt=events-rss]]

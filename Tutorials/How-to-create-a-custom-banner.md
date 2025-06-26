@@ -4,10 +4,10 @@ Creating custom banners&mdash;that is, banners thar are not announcing an event 
 | :--- | :--- | :--- |
 | ***message*** | *mandatory, string* | `"TM holidays: 23/06&ndash;27/06/2025"` |
 | ***label*** | *mandatory, string* | `"holiday"` |
-| *url* | *optional, URL string:* | `"https://www.mff.cuni.cz/"` |
+| *url* | *optional, URL string:* a link to a webpage (any) where the the banner redirects to | `"https://www.mff.cuni.cz/"` |
 | *visible* | *optional (default `true`), boolean* | `false` |
 | *autoHideBanner* | *optional (default `true`), boolean:* toggle to hide the banner after the specified date  | `true` |
-| *autoHideBannerOn* | *optional (default two days from the webpage build),string in the format YYYY-MM-DD*: date at which after which the banner will stop being displayed | `"2026-03-31"` |
+| *autoHideBannerOn* | *optional (default two days from the webpage build),string in the format YYYY-MM-DD*: date at which after which the banner will stop being displayed | `"2025-07-31"` |
 
 Here is an example of a JSON entry:
 
@@ -34,3 +34,5 @@ Here is an example of a JSON entry:
 which will produce the following banner that would be displayed till 28 June 2025.
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/banner-example-01.png|alt=banner]]
+
+> ***NOTE (banner):*** All banners provide an option to be closed using a cross button on their right side. Upon closing, the banner remains closed for 30 minutes during which the user is able to freely browse the entire website, banner-free. After 30 minutes it reappears.
