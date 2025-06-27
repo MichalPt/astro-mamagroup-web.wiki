@@ -102,7 +102,7 @@ would after a proper definition of the collection `courseLibrary` and creating i
 
 By combining all of the listed approaches you can build pretty much anything using Astro.
 
-> ***NOTE:*** *from this directly follows that the home page [www.mama-group.cz](www.mama-group.cz) is represented by the file* `/src/index.astro`.
+> ***NOTE:*** *from this directly follows that the home page [www.mama-group.cz](https://www.mama-group.cz) is represented by the file* `/src/index.astro`.
 
 
 ### Folder `/components`
