@@ -6,17 +6,18 @@ In the root folder of the project (`/astro-mamaweb`), you can find the following
 | :--- | :--- |
 | `/src` | Structured source folder used to build the website |
 | `/public` | Folder for files and images that will be publicly accessible on the website |
+| `/netlify/functions` | Scripts to be ran on the server using [Netlify Functions](https://docs.netlify.com/functions/overview/) (which is a server-less interface in fact) |
 | `.gitignore` | Hidden file specifying files that are not being tracked by GIT, and hence stored on GitHub |
 | `.env` | (You must create it first!) Hidden file containig environment variables for the project (e.g. the ORCID access token), included in `.gitignore` |
 | `astro.config.ts` | *Config file for the Astro framework (e.g. the favicon for Google, redirects within the website, or the domain are specified here) |
 | `tailwind.config.ts` | *Config file for Tailwind CSS library |
-| `netlify.toml` | *Command file for the Netlify service |
+| `netlify.toml` | *Command and configuration file for the Netlify service |
 | `package.json` | *Project dependencies, created by the package manager |
 | `postcss.config.cjs` | *Config file for PostCSS library |
 | `README.md` | The documentation you are now reading in Markdown format |
 | other | *Some unimportant config files |
 
-**Files highlighted with an asterisk (*) should not be edited until you know what you are doing or you have a good reason for it!**
+> ***IMPORTANT:*** Files highlighted with an asterisk (*) in the description should **NOT** be edited until you know what you are doing or you have a good reason for it!
 
 ---
 
@@ -30,11 +31,12 @@ The `/src` folder has the following structure:
 | `/data` | Folder with scripts to handle collections and dynamic URL |
 | `/integrations` | custom integrated scripts that are ran during the build |
 | `/layouts` | Main layouts of the pages |
+| `/loaders` | Custom loaders for loading collections, e.g. loading custom banners from a single JSON file |
 | `/pages` | **!!! The tree structure of this folder directly translates into the webpage tree !!!** ... The webpages themselves |
 | `/plugins` | Folder for script files based on plugins |
 | `/scripts` | Scripts that are used on multiple places of the website |
 | `/styles` | Folder for CSS styles |
-| `/utils` | Folder for small handy scripts |
+| `/utils` | Folder for small handy scripts for processing string, datec, etc. |
 | `content.config.ts` | Config file |
 | `site.config.ts` | Config file |
 | other... |  |
