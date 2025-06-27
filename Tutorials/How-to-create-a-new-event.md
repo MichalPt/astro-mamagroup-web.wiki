@@ -67,13 +67,14 @@ and the following banner visible till 1 July 2025:
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-banner-01.png|alt=events-banner]]
 
-The event will be listed on the two following websites besides the home page bottom:
+Besides the home page, the event post will be listed on the two *event group* page `mama-group.cz/events/tutorial` (since `group: "tutorial"`): 
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-list-01.png|alt=events-list-01]]
 
-and
+and the all-including events page [`mama-group.cz/events`](https://mama-group.cz/events):
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-list-02.png|alt=events-list-01]]
+
 
 
 ## Adding RSS feed
