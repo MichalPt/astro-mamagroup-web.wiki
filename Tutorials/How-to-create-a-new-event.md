@@ -41,7 +41,40 @@ All events are displayed on the home page bottom ([`mama-group.cz`](https://mama
 
 # Step-by-step guide
 
-...
+## Creating an example event
+
+A creation of the file `000-example.md`:
+
+```md
+---
+name: "Example event"
+group: "tutorial"
+date: ["2025-06-23", "2025-07-01"]
+createBanner: true
+autoHideBanner: true
+visible: true
+tags: ["example","prague"]
+---
+
+This is an example of an event!
+```
+
+will produce the following post:
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-post-01.png|alt=events-post]]
+
+and the following banner visible till 1 July 2025:
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-banner-01.png|alt=events-banner]]
+
+The event will be listed on the two following websites besides the home page bottom:
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-list-01.png|alt=events-list-01]]
+
+and
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/events-list-02.png|alt=events-list-01]]
+
 
 ## Adding RSS feed
 
