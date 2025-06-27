@@ -43,7 +43,39 @@ All news are displayed on the home page bottom ([`mama-group.cz`](https://mama-g
 
 # Step-by-step guide
 
-... to be added ...
+## Creating an example event
+
+A creation of the file `src/content/news/004-example.md`:
+
+```md
+---
+title: "Example"
+date: "2025-06-28"
+image: "kitten.jpg"
+tags: ['website',]
+teaser: "This is just an example!"
+createBanner: true
+autoHideBanner: false
+autoHideBannerAfter: 30
+visible: true
+---
+
+You are now looking at an example of a news post.
+
+Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
+```
+
+with an image file `kitten.jpg` saved at `public/news/` produces the following news post:
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/news-post-01.png|alt=news-post]]
+
+that will be listed, besides the home page, at the [`mama-group.cz/news/`](https://mama-group.cz/news):
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/news-list-01.png|alt=news-list]]
+
+The news post will also produce the following banner visible for 30 days since the `publishDate`, i.e. till 27 July 2025:
+
+[[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/news-banner-01.png|alt=news-banner]]
 
 ## Adding RSS feed
 
