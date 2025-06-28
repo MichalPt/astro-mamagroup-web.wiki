@@ -10,11 +10,11 @@ Here is a list of some feauture that should be working in all browser, on all de
 
 - To present current news in the group like new articles, new group members, conferences, etc. ([Home Page](https://mama-group.cz/), [News Page](https://mama-group.cz/news/))
 
-    > ***NOTE:*** Three newest posts are displayed on the interactive carousel on the home page (along with an introduction welcome slide with FMO), 10 news posts are displayed on the lower part of the home page in a section titled "News" which is a hyperlink to take you to a complete list of all news. The news posts are organized chronologically and grouped by the year of publishing. The dedicated News website also provides filtering the news using tags displayed on the right side of the screen (bottom on mobile devices).
+    > ***NOTE:*** **3** newest posts are displayed on the interactive carousel on the home page (along with an introduction welcome slide with FMO), **8** newest news posts are displayed on the lower part of the home page in a section titled "News" which is a hyperlink to take you to a complete list of all news ([`mama-group.cz/news`](https://mama-group.cz/news)). The numbers can be changed in the `site.config.ts` config file. The news posts are organized chronologically and grouped by the year of publishing. The dedicated News website also provides filtering the news using *tags* displayed on the right side of the screen (on the bottom on mobile devices).
 
 - To present events organized by our group, by our department, or by the university ([Home page](https://mama-group.cz/), [Events](https://mama-group.cz/events/))
 
-    > ***NOTE:*** 
+    > ***NOTE:*** **6** newest event posts are displayed on the bottom part of the home page in a section titled "Events" which is a hyperlink to take you to a complete list of all events ([`mama-group.cz/events`](https://mama-group.cz/events)). The numbers can be changed in the `site.config.ts` config file. The event posts are organized chronologically and grouped by the year. The dedicated Events website also provides filtering the news using *tags* displayed on the right side of the screen (on the bottom on mobile devices).
 
 - Provide an overview of current and past group members ([Research Group](https://mama-group.cz/group/)) and provide a personal website for everyone
 
@@ -24,7 +24,7 @@ Here is a list of some feauture that should be working in all browser, on all de
 
     - Updated list of publications
 
-        > ***NOTE:*** The list of publications gets updated each time the webpage is being rebuilt. If the fetch from the ORCID database fails, a cached list of publications from the last fetch is automatically used. Besides that, any visitor of the webpage can trigger a update of publication list (by triggering a website rebuilt on the server) if he knows a password. Please visit the [tutorial page](https://github.com/MichalPt/astro-mamagroup-web/wiki/How-to-refresh-list-of-publications) to learn more.
+        > ***NOTE:*** The list of publications gets updated each time the webpage is being rebuilt. If the fetch from the ORCID database fails, a cached list of publications from the last fetch is automatically used. Besides that, any visitor of the webpage can trigger a update of the publication lists (by triggering a website rebuilt on the Netlify server) if he knows a password. Please visit the [tutorial page](https://github.com/MichalPt/astro-mamagroup-web/wiki/How-to-refresh-list-of-publications) to learn more.
 
     - Website dedicated for teaching and courses
 
