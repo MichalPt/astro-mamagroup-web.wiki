@@ -73,7 +73,7 @@ that will be listed, besides the home page, at the [`mama-group.cz/news/`](https
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/news-list-01.png|alt=news-list]]
 
-The news post will also produce the following banner visible for 30 days since the `publishDate`, i.e. till 27 July 2025:
+The news post will also produce the following banner on the top of each webpage visible for 30 days since the `publishDate`, i.e. till 27 July 2025, and it will appear in the main page carousel where are being displayed 3 most recent news posts:
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/news-banner-01.png|alt=news-banner]]
 
