@@ -1,0 +1,5 @@
+I feel it's important to thank the author of the original template I used, [Artem Kutsan](https://github.com/ArtemKutsan). His template [Astro Citrus](https://astro.build/themes/details/astro-citrus/) was a great starting point for my first ever project using Astro framework and even though I rewrote many parts of the project, the original code was always a great inspiration to me.
+
+Besides, I also want to disclaim the use of AI tools during coding[^1]. Since the project was on a tight time schedule and the web page was needed to be delivered as fast as possible, my policy was&mdash;let's say&mdash;features first, optimization second. There are many parts that should definitely be rewritten in the future, optimized, refactored, commented ... but for now, I'm content with the result and with the fact, that all desired features are there and reliably working.
+
+[^1] Namely, I was using the GitHub Copilot Pro provided by the Educational license by the virtue of the Charles University. The models I was using included: Anthropic Claude Sonnet 4.0 and 3.7, OpenAI GPT-4.1, and Google Gemini 2.5 Pro.

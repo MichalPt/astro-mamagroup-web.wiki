@@ -13,3 +13,4 @@
     - [How to customize personal webpage](https://github.com/MichalPt/astro-mamagroup-web/wiki/How-to-customize-personal-webpage)
     - [How to refresh list of publications](https://github.com/MichalPt/astro-mamagroup-web/wiki/How-to-refresh-list-of-publications)
 
+5. [Disclaimer](https://github.com/MichalPt/astro-mamagroup-web/wiki/Disclaimer)
