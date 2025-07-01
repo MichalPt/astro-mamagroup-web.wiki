@@ -35,4 +35,8 @@ which will produce the following banner that would be displayed till 28 June 202
 
 [[https://raw.githubusercontent.com/wiki/MichalPt/astro-mamagroup-web/images/banner-example-01.png|alt=banner]]
 
-> ***NOTE (banner):*** All banners provide an option to be closed using a cross button on their right side. Upon closing, the banner remains closed for 30 minutes during which the user is able to freely browse the entire website, banner-free. After 30 minutes it reappears.
+> ***NOTE (banner):*** All banners provide an option to be closed using a cross button on their right side. Upon closing, the banner remains closed for 30 minutes during which the user is able to freely browse the entire website, banner-free. After 30 minutes it reappears. 
+>
+> The duration can be changed in the file:
+>
+> For debugging purposes, you can run the command  `window.resetBanner()` in the webpage console (part of web development tools of all internet browsers, usually also available by a shortkey `Ctrl+Shight+i`) to reinitialize the banner manually.
