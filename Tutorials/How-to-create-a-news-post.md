@@ -2,7 +2,7 @@
 
 In order to create a new piece of news to be displayed on the home page, you need to create a Markdown (or MDX) file in this location: `/src/content/news/NewPieceOfNews.md`
 
-The Markdown file has the following fields in the header:
+The Markdown file has the following fields in the header available:
 
 | FIELD | DESCRIPTION | EXAMPLE |
 | :--- | :--- | :--- |
@@ -20,7 +20,7 @@ The Markdown file has the following fields in the header:
 
 > **NOTE:** The definition of these fields can be found in the TypeScript file `/src/content.config.ts`. The definitions of the loading schemas follow the syntax of [Zod 4](https://zod.dev/api).
 
-The header can look something like this:
+The header can look something like this (it's a block between two `---` separators right in the beginning of the file):
 
 ```md
 ---
