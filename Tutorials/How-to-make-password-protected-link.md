@@ -88,6 +88,6 @@ In order to create a password-protected link, you need to follow these steps:
     </SecuredLink>
     ```
 
-    > **IMPORTANT:** `pwdVariable` is the name of environment variable storing the password hash you created in preceding steps, **not** the hash itself! And `urlVariable` is the name of the environment variable storing the URL you want to protect, **NOT** the URL itself!
+    > **IMPORTANT:** `pwdVariable` is the name of environment variable storing the password hash you created in preceding steps, **NOT** the hash itself! And `urlVariable` is the name of the environment variable storing the URL you want to protect, **NOT** the URL itself!
 
     Thats it! Now the link is protected by a password only you know. Netlify server knows only the hash and the protected URL.
