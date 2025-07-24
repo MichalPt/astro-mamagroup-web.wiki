@@ -2,6 +2,8 @@
 
 In order to create a new piece of news to be displayed on the home page, you need to create a Markdown (or MDX) file in this location: `/src/content/news/NewPieceOfNews.md`
 
+> **NOTE (MDX):** The MDX (.mdx) format offers much wider possibilities, such as embedding Astro components, but for the sake of simplicity, we will focus on the Markdown format in this guide. The MDX format is described in the [MDX documentation](https://mdxjs.com/docs/).
+
 The Markdown file has the following fields in the header available:
 
 | FIELD | DESCRIPTION | EXAMPLE |

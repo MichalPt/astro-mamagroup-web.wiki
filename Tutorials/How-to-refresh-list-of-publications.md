@@ -4,13 +4,13 @@ Right below the website headline you can see a status info about the last fetchi
 
 A dialog window will popup asking you to enter a password:
 
-> ***NOTE (security):*** Since each rebuilding of the website by the Netlify service counts towards a limited amount of bouilding time included in the free hosting plan, I decided to make sure the rebuilding cannot be triggered by webcrawlers, random website visitors, or trolls. The password is saved as a hash using a bcrypt library and its validation as well as the consewuent triggering of the publication list refresh is performed completely on the Netlify server rather than on the client side.
+> ***NOTE (security):*** Since each rebuilding of the website by the Netlify service counts towards a limited amount of bouilding time included in the free hosting plan, I decided to make sure the rebuilding cannot be triggered by webcrawlers, random website visitors, or trolls. The password is saved as a hash using a bcrypt library and its validation as well as the consequent triggering of the publication list refresh is performed completely on the Netlify server rather than on the client side.
 
 ## How to change the password 
 
 In order to change the password:
 
-1. Use the JS script located at `src/scripts/generateHash.js` to generate a new hash. You need JavaScript (Node.js) installed. You can run the script by the following command
+1. Use the JS script located at `src/scripts/generateHash.js` to generate a new password hash. You need JavaScript (Node.js) installed. You can run the script by the following command in your terminal:
 
    ```bash
    node src/scripts/generateHash.js NEW_PASSWORD
@@ -18,7 +18,7 @@ In order to change the password:
 
    and then copy the outputed hash.
 
-2. Now you need to replace the old hashed password on all of the places (depending on your usecase):
+2. Now you need to replace the old hashed password on all of the locations (depending on your usecase):
 
     - Netlify environment variables: (**IMPORTANT**)
         
