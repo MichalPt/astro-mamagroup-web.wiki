@@ -71,6 +71,8 @@ In order to create a password-protected link, you need to follow these steps:
     or this way in `.mdx` file:
 
     ```mdx
+    ---
+
     ... Markdown header ...
 
     ---
