@@ -12,6 +12,7 @@ The Markdown file has the following fields in the header available:
 | ***date*** | *mandatory, string in the format YYYY-MM-DD* | `"2026-03-31"` |
 | *updatedDate* | *optional, string int he format YYYY-MM-DD* | `"2026-04-01"` |
 | *image* | *optional, string:* name of the file within `/src/assets/images` | `"group-photo.jpg"` |
+| *useImageInHeader* | *optional (default `true`), boolean:* toggle to use the image in the header of the news post. If set to `false`, the author can for example use a different images for the news announcement on the home page and for the news post itself (needs to be specified manually then). | `false` | 
 | *tags* | *optional, array of strings* | `["award", "poster", "conference"]` |
 | *teaser* | *optional, string:* short description of the news | `"Members of our group were awarded for their posters"` |
 | *visible* | *optional (default `true`), boolean* | `false` |
@@ -29,6 +30,7 @@ The header can look something like this (it's a block between two `---` separato
 title: "Les Houches 2025"
 date: "2025-03-01"
 image: "/news/les-houches-2025.WebP"
+useImageInHeader: true
 tags: ['leshouches', 'school', 'group']
 teaser: "Our entire group attended the winter school and follow-up workshop in Les Houches (FR)."
 createBanner: true
